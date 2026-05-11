@@ -1,0 +1,20 @@
+# Keep raw Lua source local
+*.lua
+
+# Allow obfuscated/release Lua builds to be committed
+!*ENC.lua
+
+# Local runtime/config/output files
+FyyCommunityConfig/
+FyyVerifyyy/
+FyyConfig/
+*.log
+*.tmp
+recording.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
